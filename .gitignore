@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+*.xlsx
+*.log
+
+# Leftover Node.js directories
+api/
+frontend/
+node_modules/
+
